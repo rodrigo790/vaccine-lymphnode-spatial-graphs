@@ -1,5 +1,7 @@
 {
   "results/lymphnode_maps.png": "951cca30d57e50e9642b573518d8ce1d6b109065e79b3e3a4c3caba7bd72039c",
+  "results/neighbour_enrichment.csv": "d9b41872cedab76b0cc194b3c88249753208c3a677953eafd91794eccbcfb2db",
   "results/sample_audit.csv": "b034aac00f49211c21797835f16880b228f44bd6d826cfd0974bffc7ae28c845",
+  "results/section_enrichment.csv": "05fd2ad149af6d01738812df46d7c73c6b92c714cf9e1f6fbe5955f0c4c75e52",
   "results/spatial_controls.csv": "7b995b730a7095df824ee8b04469310fbacfdd56139aa71b2a42632326e1de5a"
 }

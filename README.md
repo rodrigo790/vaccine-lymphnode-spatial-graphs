@@ -19,6 +19,7 @@ python -m pip install -r requirements.txt
 python -m unittest discover -v
 python verify.py
 python analysis.py
+python expression.py
 ```
 
 The checksum command verifies the committed release. Reruns can change benchmark timings, compressed file timestamps and rendered graphics.
@@ -32,3 +33,6 @@ The checksum command verifies the committed release. Reruns can change benchmark
 - [Original data or method](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE336618)
 
 The MIT license covers repository code. Original datasets, model weights and structural coordinates retain the terms of their providers. Only aggregate results are redistributed here.
+
+
+An independent RNA analysis joins coordinates and counts on section, field and cell ID. Compare B-marker and T-marker dominance over eight-neighbour graphs after excluding ties and cells with fewer than two counts in the dominant panel. The median excess of same-state edges above permutation expectation ranges from −0.010 to 0.113 across sections. [Section-level enrichment](results/section_enrichment.csv).

@@ -28,5 +28,35 @@
     "sha256": "9460cb9b1b715e04dfbb961fb9fc5c7091e749bf13de0de509626330d59999c4",
     "bytes": 1682626,
     "verified": "2026-11-26"
+  },
+  "GSE336618_LymphnodeV112_exprMat_file.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336618/suppl/GSE336618_LymphnodeV112_exprMat_file.csv.gz",
+    "sha256": "0261d767bc594656722a8bc12045fb00c9f3c92558148b2cf32eead670ae0752",
+    "bytes": 93675873,
+    "verified": "2026-11-26"
+  },
+  "GSE336618_W19_exprMat_file.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336618/suppl/GSE336618_W19_exprMat_file.csv.gz",
+    "sha256": "f1e8c6b492912292e6d16ba462474633994996b327395934d091633a819b85e4",
+    "bytes": 6559351,
+    "verified": "2026-11-26"
+  },
+  "GSE336618_W38_exprMat_file.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336618/suppl/GSE336618_W38_exprMat_file.csv.gz",
+    "sha256": "953abaafa6abf05944c733dcf35bb82c9368b477b75f510d2c919e439f2999c1",
+    "bytes": 2049962,
+    "verified": "2026-11-26"
+  },
+  "GSE336618_X19_exprMat_file.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336618/suppl/GSE336618_X19_exprMat_file.csv.gz",
+    "sha256": "7cd1018800fdb25878f807671d5e45e6e45369242451f5a6012accbcaef3901b",
+    "bytes": 5978248,
+    "verified": "2026-11-26"
+  },
+  "GSE336618_X38_exprMat_file.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE336nnn/GSE336618/suppl/GSE336618_X38_exprMat_file.csv.gz",
+    "sha256": "6cd0890ec69edf61abd72788c48bba901e870001e8d643faaa5a09b2a7ec537d",
+    "bytes": 2729042,
+    "verified": "2026-11-26"
   }
 }
